@@ -5,13 +5,13 @@
 class Postero < Formula
   desc "Postero (pstr) is a terminal-first email client (TUI + CLI)"
   homepage "https://github.com/kriuchkov/postero"
-  version "1.0.2"
+  version "1.1.0"
   license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kriuchkov/postero/releases/download/v1.0.2/postero_Darwin_x86_64.tar.gz"
-      sha256 "3b929ce4c4cac527edcc283566c771de5809f9b52bac21fe3d5c6b000797568f"
+      url "https://github.com/kriuchkov/postero/releases/download/v1.1.0/postero_Darwin_x86_64.tar.gz"
+      sha256 "5d136a306a48b738edb326ec6f784c9d58de059e0d791169c2cddca3b4508303"
 
       define_method(:install) do
         bin.install "pstr"
@@ -19,8 +19,8 @@ class Postero < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kriuchkov/postero/releases/download/v1.0.2/postero_Darwin_arm64.tar.gz"
-      sha256 "d7eeb04625cf801400243b7983a98d753e3593db9a6c5aff03e87459142caf4d"
+      url "https://github.com/kriuchkov/postero/releases/download/v1.1.0/postero_Darwin_arm64.tar.gz"
+      sha256 "610263986fd383a5d5f50df763ddb39b777acf1be2f073f89786e5652c8669de"
 
       define_method(:install) do
         bin.install "pstr"
@@ -31,16 +31,16 @@ class Postero < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kriuchkov/postero/releases/download/v1.0.2/postero_Linux_x86_64.tar.gz"
-      sha256 "8650749ac7d0d4ef953cab75e1e41146170adf5a17fa4b84952b1a9035cad82b"
+      url "https://github.com/kriuchkov/postero/releases/download/v1.1.0/postero_Linux_x86_64.tar.gz"
+      sha256 "32f82b810550fea2104447fef969afc51011fd89d9db82daeb432dc028b5262c"
       define_method(:install) do
         bin.install "pstr"
         generate_completions_from_executable(bin/"pstr", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kriuchkov/postero/releases/download/v1.0.2/postero_Linux_arm64.tar.gz"
-      sha256 "ff00fb1677c86586580d271d89788f7014e4fde9419e82f8a7c4dab5f09bb915"
+      url "https://github.com/kriuchkov/postero/releases/download/v1.1.0/postero_Linux_arm64.tar.gz"
+      sha256 "95efeaf70ce3cc06d247647531d5cf212b4e41260afd8dc35dca091ca040f5a3"
       define_method(:install) do
         bin.install "pstr"
         generate_completions_from_executable(bin/"pstr", "completion")
